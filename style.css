@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: white;
+  min-height: 100vh;
+}
+
+.header {
+  background-color: #1a1a1a;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border-bottom: 2px solid #2e7d32;
+}
+
+.header img {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+}
+
+.header h1 {
+  font-size: 22px;
+  color: #f9c000;
+}
+
+.feed {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: #1a1a1a;
+  border-radius: 12px;
+  padding: 16px;
+  border-left: 4px solid #2e7d32;
+}
+
+.match {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 8px;
+}
+
+.tip {
+  font-size: 14px;
+  color: #aaa;
+  margin-bottom: 6px;
+}
+
+.odds {
+  font-size: 14px;
+  color: #f9c000;
+  margin-bottom: 10px;
+}
+
+.result-won { color: #4caf50; font-weight: bold; font-size: 14px; }
+.result-lost { color: #f44336; font-weight: bold; font-size: 14px; }
+.result-pending { color: #aaa; font-size: 14px; }
+
+.stats {
+  max-width: 500px;
+  margin: 16px auto 0;
+  padding: 0 16px;
+  display: flex;
+  gap: 10px;
+}
+
+.stat-box {
+  flex: 1;
+  background: #1a1a1a;
+  border-radius: 10px;
+  padding: 12px;
+  text-align: center;
+}
+
+.stat-box .num {
+  font-size: 22px;
+  font-weight: bold;
+  color: #f9c000;
+}
+
+.stat-box .label {
+  font-size: 11px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+.admin-container {
+  max-width: 500px;
+  margin: 30px auto;
+  padding: 0 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-container h2 {
+  color: #f9c000;
+  font-size: 18px;
+}
+
+.admin-container input {
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #1a1a1a;
+  color: white;
+  font-size: 14px;
+}
+
+.admin-container button {
+  padding: 12px;
+  background: #2e7d32;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.admin-container button:hover {
+  background: #388e3c;
+}
+
+.admin-card {
+  background: #1a1a1a;
+  border-radius: 10px;
+  padding: 14px;
+  border-left: 4px solid #f9c000;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.admin-card select {
+  padding: 8px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 6px;
+}
+
+.delete-btn {
+  padding: 8px !important;
+  background: #c62828 !important;
+  font-size: 13px !important;
+}

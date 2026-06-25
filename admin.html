@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Bet Nation Admin</title>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <div class="header">
+      <img src="logo.png" alt="Bet Nation">
+      <h1>Bet Nation Admin</h1>
+    </div>
+
+    <div class="admin-container" id="loginPage">
+      <h2>Admin Login</h2>
+      <input type="password" id="passwordInput" placeholder="Enter admin password">
+      <button onclick="checkPassword()">Login</button>
+      <p id="loginError" style="color: red; display: none;">Wrong password!</p>
+    </div>
+
+    <div class="admin-container" id="adminPage" style="display: none;">
+      <h2>Post Prediction</h2>
+      <input type="text" id="matchInput" placeholder="e.g. Man City vs Arsenal">
+      <input type="text" id="tipInput" placeholder="e.g. Both Teams to Score">
+      <input type="text" id="oddsInput" placeholder="e.g. 1.85">
+      <button onclick="addPrediction()">Post Prediction</button>
+      <p id="successMsg" style="color: #4caf50; display: none;">Prediction posted! ✅</p>
+
+      <h2 style="margin-top: 30px;">Manage Predictions</h2>
+      <div id="adminFeed"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
