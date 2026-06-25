@@ -9,7 +9,7 @@ self.addEventListener('install', function(event) {
         '/style.css',
         '/script.js',
         '/manifest.json',
-        '/logo.png'
+        '/logo.png.jpeg'
       ])
     })
   )
