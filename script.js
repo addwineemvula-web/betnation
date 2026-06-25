@@ -120,5 +120,7 @@ async function loadFeed() {
     `
   }
 }
-
+if ('serviceWorker' in navigator) {
+  navigator.serviceWorker.register('sw.js')
+}
 loadFeed()
